@@ -1,0 +1,179 @@
+# Copyright (c) 2025-2026 Huawei Device Co., Ltd.
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+# http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+warning:
+
+- name: ANNOTATION_UNUSED_GENERIC_ALIAS_WARN
+  id: 9
+  message: "Type alias generic parameter '{}' is not used in type annotation"
+
+- name: ASSIGN_TO_READONLY
+  id: 16
+  message: "Cannot assign to '{}' because it is a read-only property."
+
+- name: BOOST_EQUALITY_STATEMENT
+  id: 4
+  message: "Boost Equality Statement. Change sides of binary expression."
+
+- name: CLASS_COMPOSITE_KEY_USE_STRING
+  id: 98268
+  message: "Key in class composite should be identifier, the use of strings as keys will be deprecated soon"
+
+- name: DUPLICATE_ALIAS
+  id: 32596
+  message: "'{}' is explicitly used with alias several times"
+
+- name: DUPLICATE_EXPORT_ALIASES
+  id: 73
+  message: "Duplicated export aliases for '{}'."
+
+- name: DUPLICATE_IMPORT
+  id: 125428
+  message: "'{}' has already imported"
+
+- name: DUPLICATE_SIGS
+  id: 12
+  message: "Detect duplicate signatures, use '{}{}' to replace"
+
+- name: EMPTY_EXPORT_SPECIFIER_LIST
+  id: 3614
+  message: "Nothing is exported."
+
+- name: EMPTY_SOURCE_FILE
+  id: 20000
+  message: "The source file '{}' is empty."
+
+- name: ENUM_DEPRECATED_CAST
+  id: 30
+  message: "Enum cast is deprecated. Cast support from '{}' to '{}' will be removed. Please use 'valueOf' or 'fromValue'."
+  strict: true
+
+- name: EXTENSION_MISMATCH
+  id: 25
+  message: "Not matching extensions! Sourcefile: {}, Manual(used): {}"
+
+- name: EXTENSION_NONPUBLIC_COLLISION
+  id: 13
+  message: "The extension function '{}' has the same name with non-public method in class {}"
+
+- name: FINALLY_CANT_COMPLETE
+  id: 21
+  message: "Finally clause cannot complete normally"
+
+- name: FUNCTION_ASM_SIG_COLLISION
+  id: 22
+  message: "Function {} with this assembly signature already declared."
+
+- name: GEN_STDLIB_DECLS
+  id: 2002
+  message: "A 'stdlib' source '{}' is resolved to a '.d.ets' file in '--gen-stdlib' mode. Please use '--arktsconfig=<panda_src>/plugins/ets/stdlib/stdconfig.json'"
+
+- name: GETTER_LOOP
+  id: 23
+  message: "Reading the value of the property inside its getter may lead to an endless loop."
+
+- name: IMPLICIT_BOXING_TO
+  id: 7
+  message: "Implicit Boxing to {}{}."
+
+- name: IMPLICIT_UNBOXING_TO
+  id: 8
+  message: "Implicit Unboxing to {}{}."
+
+- name: IMPROPER_NUMERIC_CAST
+  id: 29
+  message: "'As' expression for cast is deprecated for numeric types. Use explicit conversion function {}.to{}(...) instead."
+  strict: true
+
+- name: INCOMPATIBLE_TYPE_FOR_OVERRIDE
+  id: 52491
+  message: "{}{} in {} cannot override {}{} in {} because overriding type is not compatible with the base type."
+  strict: true
+
+- name: INITIALIZERS_IN_AMBIENT_CONTEXTS
+  id: 125
+  message: "Initializers are not allowed in ambient contexts."
+  strict: true
+
+- name: INIT_IN_AMBIENT
+  id: 153
+  message: "Initializers are not allowed in ambient contexts: {}"
+  strict: true
+
+- name: MAYBE_FALLTHROUGH
+  id: 20
+  message: "Possible fall-through into case"
+
+- name: MAYBE_REASSIGNED
+  id: 17
+  message: "{} '{}' might already have been assigned."
+
+- name: NO_OHMURL
+  id: 11
+  message: "'ohmUrl' for module '{}' wasn't specified"
+
+- name: NULLISH_OPERAND
+  id: 14
+  message: "Bad operand type, the operand of the non-nullish expression is 'null' or 'undefined'."
+
+- name: PROHIBIT_TOP_LEVEL_STATEMENTS
+  id: 3
+  message: "Prohibit top-level statements."
+
+- name: REPLACE_ASYNC_FUNCTION_WITH_COROUTINE
+  id: 5
+  message: "Replace asynchronous function with coroutine."
+
+- name: REPLACE_LAMBDA_FUNCTION_WITH_REGULAR_FUNCTION
+  id: 6
+  message: "Replace the lambda function with a regular function."
+
+- name: REWRITE_OUTPUT_IN_CLI
+  id: 77069
+  message: "Output presented in config, used from cli args"
+
+- name: SETTER_LOOP
+  id: 24
+  message: "Assigning new value to the property inside its setter may lead to an endless loop."
+
+- name: SUGGEST_FINAL_MODIFIER_FOR_CLASS
+  id: 1
+  message: "Suggest 'final' modifier for class."
+
+- name: SUGGEST_FINAL_MODIFIER_FOR_METHOD
+  id: 2
+  message: "Suggest 'final' modifier for method."
+
+- name: THIS_OR_SUPER_IN_FIELD_INITIALIZER
+  id: 10
+  message: "The instance field initializer expression cannot use the {}."
+
+- name: UNREACHABLE_STMT
+  id: 26
+  message: "Unreachable statement."
+  code_fix_ids: [FixUnreachableCode]
+
+- name: USED_TYPE_IS_NOT_EXPORTED
+  id: 1236581
+  message: "Type '{}' used in export declaration(s) is not exported."
+  strict: true
+
+graveyard:
+- 18
+- 19
+- 27
+- 28
+- 11567
+- 49710
+- 122948
+# See ets_frontend/ets2panda/util/diagnostic/README.md before contributing.
